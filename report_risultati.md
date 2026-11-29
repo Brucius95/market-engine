@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **45** · esiti misurati: **33** · in attesa: **12** · ultimo evento: 2026-11-29 11:21 CET
+Episodi registrati: **46** · esiti misurati: **33** · in attesa: **13** · ultimo evento: 2026-11-29 19:49 CET
 
 Calibrazione: 4 esiti su 23 (17%) dentro l'intervallo 25°-75° (atteso circa 50%, p < 0.01)
 
@@ -34,6 +34,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | movimento anomalo in calo (MARA) | 1 (1) | 0 | — | 54% | 45% | — | — | non verificato |
 | movimento anomalo in rialzo (GOOGL) | 1 (1) | 0 | — | 62% | 59% | — | — | non verificato |
 | movimento anomalo in rialzo (TSLA) | 1 (1) | 0 | — | 90% | 54% | — | — | non verificato |
+| notizie dazi_commercio | 1 (0) | 0 | — | 57% | 66% | — | — | non verificato |
 | positioning net-short | 1 (0) | 0 (+1 già in corso) | — | — | — | — | — | non verificato |
 
 ## In attesa di esito
@@ -50,6 +51,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-23 | movimento anomalo in rialzo (TSLA) | Tesla Inc. | TSLA | 10 giorni di borsa | push | — |
 | 2026-11-24 | drawdown oltre -25% (AVAX-USD) | Avalanche | AVAX-USD | 10 giorni di borsa | push | no |
 | 2026-11-25 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
+| 2026-11-27 | notizie dazi_commercio | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-11-28 | drawdown oltre -25% (AVAX-USD) | Avalanche | AVAX-USD | 10 giorni di borsa | push | no |
 | 2026-11-29 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
 
