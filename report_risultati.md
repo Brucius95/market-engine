@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **46** · esiti misurati: **33** · in attesa: **13** · ultimo evento: 2026-11-29 19:49 CET
+Episodi registrati: **46** · esiti misurati: **34** · in attesa: **12** · ultimo evento: 2026-11-29 19:49 CET
 
 Calibrazione: 4 esiti su 23 (17%) dentro l'intervallo 25°-75° (atteso circa 50%, p < 0.01)
 
@@ -12,7 +12,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Segnale | Episodi (push) | Esiti | In rialzo | Storico | Normale | Mediana | Dentro 25°-75° | Stato |
 |---|---|---|---|---|---|---|---|---|
-| drawdown oltre -25% (AVAX-USD) | 7 (7) | 3 (+1 già in corso) | 0% | 35% | 43% | -12.7% | 33% | non verificato |
+| drawdown oltre -25% (AVAX-USD) | 7 (7) | 3 (+2 già in corso) | 0% | 35% | 43% | -12.7% | 33% | non verificato |
 | drawdown oltre -28% (DOGE-USD) | 6 (6) | 3 (+2 già in corso) | 0% | 53% | 45% | -3.3% | 67% | non verificato |
 | VIX elevato | 4 (0) | 2 | 0% | 65% | 66% | -3.4% | 0% | non verificato |
 | drawdown oltre -18% (ETH-USD) | 2 (2) | 2 | 0% | 33% | 48% | -15.6% | 0% | non verificato |
@@ -44,7 +44,6 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-16 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-11-17 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-11-19 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
-| 2026-11-20 | drawdown oltre -25% (AVAX-USD) | Avalanche | AVAX-USD | 10 giorni di borsa | push | sì, dal 2026-11-14 (giorno 6): non confrontato con lo storico |
 | 2026-11-20 | movimento anomalo in calo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
 | 2026-11-20 | movimento anomalo in calo (MARA) | MARA Holdings Inc. | MARA | 10 giorni di borsa | push | — |
 | 2026-11-23 | movimento anomalo in rialzo (GOOGL) | Alphabet Inc. Class A | GOOGL | 10 giorni di borsa | push | — |
@@ -59,6 +58,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Dal → al | Segnale | Rendimento | Dentro 25°-75° | Direzione corretta | Già in corso alla registrazione |
 |---|---|---|---|---|---|
+| 2026-11-20 → 2026-11-30 | drawdown oltre -25% (AVAX-USD) | -2.0% | — | — | sì, dal 2026-11-14 (giorno 6): non confrontato con lo storico |
 | 2026-11-19 → 2026-11-29 | drawdown oltre -28% (DOGE-USD) | -4.6% | — | — | sì, dal 2026-11-18 (giorno 1): non confrontato con lo storico |
 | 2026-11-18 → 2026-11-28 | drawdown oltre -28% (DOGE-USD) | -4.1% | no | — | no |
 | 2026-11-13 → 2026-11-27 | crypto in paura estrema | -10.1% | no | — | — |
@@ -88,4 +88,3 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-05 → 2026-11-15 | drawdown oltre -25% (AVAX-USD) | -12.7% | no | — | no |
 | 2026-10-30 → 2026-11-13 | positioning net-short | -0.6% | — | — | sì, data di inizio non nota: non confrontato con lo storico |
 | 2026-10-30 → 2026-11-13 | spread credito in allargamento | -0.6% | — | — | sì, data di inizio non nota: non confrontato con lo storico |
-| 2026-10-30 → 2026-11-13 | drawdown oltre -6% (GC=F) | +0.1% | — | — | sì, dal 2026-09-21 (giorno 29): non confrontato con lo storico |
