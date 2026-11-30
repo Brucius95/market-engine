@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **46** · esiti misurati: **34** · in attesa: **12** · ultimo evento: 2026-11-29 19:49 CET
+Episodi registrati: **47** · esiti misurati: **34** · in attesa: **13** · ultimo evento: 2026-12-01 00:07 CET
 
 Calibrazione: 4 esiti su 23 (17%) dentro l'intervallo 25°-75° (atteso circa 50%, p < 0.01)
 
@@ -32,7 +32,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | spread credito in allargamento | 4 (0) | 1 (+1 già in corso) | 0% | 55% | 66% | -4.5% | 0% | non verificato |
 | drawdown oltre -10% (SI=F) | 1 (1) | 0 (+1 già in corso) | — | 64% | 54% | — | — | non verificato |
 | movimento anomalo in calo (MARA) | 1 (1) | 0 | — | 54% | 45% | — | — | non verificato |
-| movimento anomalo in rialzo (GOOGL) | 1 (1) | 0 | — | 62% | 59% | — | — | non verificato |
+| movimento anomalo in rialzo (GOOGL) | 2 (2) | 0 | — | 62% | 59% | — | — | non verificato |
 | movimento anomalo in rialzo (TSLA) | 1 (1) | 0 | — | 90% | 54% | — | — | non verificato |
 | notizie dazi_commercio | 1 (0) | 0 | — | 57% | 66% | — | — | non verificato |
 | positioning net-short | 1 (0) | 0 (+1 già in corso) | — | — | — | — | — | non verificato |
@@ -53,6 +53,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-27 | notizie dazi_commercio | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-11-28 | drawdown oltre -25% (AVAX-USD) | Avalanche | AVAX-USD | 10 giorni di borsa | push | no |
 | 2026-11-29 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
+| 2026-11-30 | movimento anomalo in rialzo (GOOGL) | Alphabet Inc. Class A | GOOGL | 10 giorni di borsa | push | — |
 
 ## Ultimi esiti (max 30)
 
