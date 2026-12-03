@@ -1,8 +1,8 @@
 # Registro dei risultati
 
-Episodi registrati: **48** · esiti misurati: **35** · in attesa: **13** · ultimo evento: 2026-12-02 11:05 CET
+Episodi registrati: **49** · esiti misurati: **36** · in attesa: **13** · ultimo evento: 2026-12-03 13:35 CET
 
-Calibrazione: 5 esiti su 24 (21%) dentro l'intervallo 25°-75° (atteso circa 50%, p < 0.01)
+Calibrazione: 6 esiti su 25 (24%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.01)
 
 Regole: esito = chiusura dopo N giorni di borsa sullo stesso asset del backtest. Un segnale verificato con almeno 20 esiti che non batte la frequenza normale (p < 0.05) va riportato a "solo log". Nessun segnale diventa verificato con meno di 20 esiti.
 
@@ -12,9 +12,9 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Segnale | Episodi (push) | Esiti | In rialzo | Storico | Normale | Mediana | Dentro 25°-75° | Stato |
 |---|---|---|---|---|---|---|---|---|
+| VIX elevato | 4 (0) | 3 | 33% | 65% | 66% | -2.3% | 33% | non verificato |
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 3 (+2 già in corso) | 0% | 35% | 43% | -12.7% | 33% | non verificato |
-| drawdown oltre -28% (DOGE-USD) | 6 (6) | 3 (+2 già in corso) | 0% | 53% | 45% | -3.3% | 67% | non verificato |
-| VIX elevato | 4 (0) | 2 | 0% | 65% | 66% | -3.4% | 0% | non verificato |
+| drawdown oltre -28% (DOGE-USD) | 7 (7) | 3 (+2 già in corso) | 0% | 52% | 45% | -3.3% | 67% | non verificato |
 | drawdown oltre -18% (ETH-USD) | 2 (2) | 2 | 0% | 33% | 48% | -15.6% | 0% | non verificato |
 | spread credito in allargamento | 4 (0) | 2 (+1 già in corso) | 0% | 55% | 66% | -2.3% | 50% | non verificato |
 | crypto in paura estrema | 1 (0) | 1 | 0% | 39% | 52% | -10.1% | 0% | non verificato |
@@ -41,7 +41,6 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Dal | Segnale | Posizione | Asset misurato | Orizzonte | Invio | Già in corso alla registrazione |
 |---|---|---|---|---|---|---|
-| 2026-11-17 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-11-19 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-11-20 | movimento anomalo in calo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
 | 2026-11-20 | movimento anomalo in calo (MARA) | MARA Holdings Inc. | MARA | 10 giorni di borsa | push | — |
@@ -54,11 +53,13 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-29 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
 | 2026-11-30 | movimento anomalo in rialzo (GOOGL) | Alphabet Inc. Class A | GOOGL | 10 giorni di borsa | push | — |
 | 2026-12-02 | drawdown oltre -25% (AVAX-USD) | Avalanche | AVAX-USD | 10 giorni di borsa | push | sì, dal 2026-12-01 (giorno 1): non confrontato con lo storico |
+| 2026-12-03 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
 
 ## Ultimi esiti (max 30)
 
 | Dal → al | Segnale | Rendimento | Dentro 25°-75° | Direzione corretta | Già in corso alla registrazione |
 |---|---|---|---|---|---|
+| 2026-11-17 → 2026-12-02 | VIX elevato | +0.9% | sì | — | — |
 | 2026-11-16 → 2026-12-01 | spread credito in allargamento | -0.1% | sì | — | — |
 | 2026-11-20 → 2026-11-30 | drawdown oltre -25% (AVAX-USD) | -2.0% | — | — | sì, dal 2026-11-14 (giorno 6): non confrontato con lo storico |
 | 2026-11-19 → 2026-11-29 | drawdown oltre -28% (DOGE-USD) | -4.6% | — | — | sì, dal 2026-11-18 (giorno 1): non confrontato con lo storico |
@@ -88,4 +89,3 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-07 → 2026-11-17 | drawdown oltre -25% (AVAX-USD) | -12.7% | no | — | no |
 | 2026-11-05 → 2026-11-15 | drawdown oltre -20% (SOL-USD) | -22.0% | — | — | sì, dal 2026-10-29 (giorno 7): non confrontato con lo storico |
 | 2026-11-05 → 2026-11-15 | drawdown oltre -25% (AVAX-USD) | -12.7% | no | — | no |
-| 2026-10-30 → 2026-11-13 | positioning net-short | -0.6% | — | — | sì, data di inizio non nota: non confrontato con lo storico |
