@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **49** · esiti misurati: **38** · in attesa: **11** · ultimo evento: 2026-12-03 13:35 CET
+Episodi registrati: **50** · esiti misurati: **38** · in attesa: **12** · ultimo evento: 2026-12-05 00:45 CET
 
 Calibrazione: 8 esiti su 27 (30%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.05)
 
@@ -14,7 +14,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 |---|---|---|---|---|---|---|---|---|
 | VIX elevato | 4 (0) | 4 | 50% | 65% | 66% | -0.7% | 50% | non verificato |
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 4 (+2 già in corso) | 0% | 35% | 43% | -10.3% | 50% | non verificato |
-| drawdown oltre -28% (DOGE-USD) | 7 (7) | 3 (+2 già in corso) | 0% | 52% | 45% | -3.3% | 67% | non verificato |
+| drawdown oltre -28% (DOGE-USD) | 8 (8) | 3 (+2 già in corso) | 0% | 52% | 45% | -3.3% | 67% | non verificato |
 | drawdown oltre -18% (ETH-USD) | 2 (2) | 2 | 0% | 33% | 48% | -15.6% | 0% | non verificato |
 | spread credito in allargamento | 4 (0) | 2 (+1 già in corso) | 0% | 55% | 66% | -2.3% | 50% | non verificato |
 | crypto in paura estrema | 1 (0) | 1 | 0% | 39% | 52% | -10.1% | 0% | non verificato |
@@ -52,6 +52,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-30 | movimento anomalo in rialzo (GOOGL) | Alphabet Inc. Class A | GOOGL | 10 giorni di borsa | push | — |
 | 2026-12-02 | drawdown oltre -25% (AVAX-USD) | Avalanche | AVAX-USD | 10 giorni di borsa | push | sì, dal 2026-12-01 (giorno 1): non confrontato con lo storico |
 | 2026-12-03 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
+| 2026-12-04 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
 
 ## Ultimi esiti (max 30)
 
