@@ -1,8 +1,8 @@
 # Registro dei risultati
 
-Episodi registrati: **52** · esiti misurati: **41** · in attesa: **11** · ultimo evento: 2026-12-08 01:49 CET
+Episodi registrati: **52** · esiti misurati: **43** · in attesa: **9** · ultimo evento: 2026-12-08 01:49 CET
 
-Calibrazione: 9 esiti su 30 (30%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.04)
+Calibrazione: 10 esiti su 32 (31%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.05)
 
 Regole: esito = chiusura dopo N giorni di borsa sullo stesso asset del backtest. Un segnale verificato con almeno 20 esiti che non batte la frequenza normale (p < 0.05) va riportato a "solo log". Nessun segnale diventa verificato con meno di 20 esiti.
 
@@ -28,12 +28,12 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | movimento anomalo in calo (TSLA) | 2 (2) | 1 | 100% | 60% | 54% | +8.9% | 0% | non verificato |
 | movimento anomalo in rialzo (AAPL) | 1 (1) | 1 | 100% | 75% | 61% | +0.8% | 0% | non verificato |
 | movimento anomalo in rialzo (AMZN) | 1 (1) | 1 | 0% | 55% | 59% | -0.6% | 100% | non verificato |
+| movimento anomalo in rialzo (GOOGL) | 2 (2) | 1 | 100% | 62% | 59% | +0.9% | 100% | non verificato |
 | movimento anomalo in rialzo (MSFT) | 1 (1) | 1 | 0% | 88% | 62% | -9.4% | 0% | non verificato |
 | movimento anomalo in rialzo (RIOT) | 1 (1) | 1 | 100% | 67% | 49% | +22.3% | 0% | non verificato |
+| movimento anomalo in rialzo (TSLA) | 1 (1) | 1 | 0% | 90% | 54% | -5.4% | 0% | non verificato |
 | notizie sanzioni | 1 (0) | 1 | 0% | — | — | -10.2% | — | non verificato |
 | drawdown oltre -10% (SI=F) | 1 (1) | 0 (+1 già in corso) | — | 64% | 54% | — | — | non verificato |
-| movimento anomalo in rialzo (GOOGL) | 2 (2) | 0 | — | 62% | 59% | — | — | non verificato |
-| movimento anomalo in rialzo (TSLA) | 1 (1) | 0 | — | 90% | 54% | — | — | non verificato |
 | notizie dazi_commercio | 1 (0) | 0 | — | 57% | 66% | — | — | non verificato |
 | positioning net-short | 1 (0) | 0 (+1 già in corso) | — | — | — | — | — | non verificato |
 
@@ -41,8 +41,6 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Dal | Segnale | Posizione | Asset misurato | Orizzonte | Invio | Già in corso alla registrazione |
 |---|---|---|---|---|---|---|
-| 2026-11-23 | movimento anomalo in rialzo (GOOGL) | Alphabet Inc. Class A | GOOGL | 10 giorni di borsa | push | — |
-| 2026-11-23 | movimento anomalo in rialzo (TSLA) | Tesla Inc. | TSLA | 10 giorni di borsa | push | — |
 | 2026-11-25 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-11-27 | notizie dazi_commercio | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-11-29 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
@@ -57,6 +55,8 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Dal → al | Segnale | Rendimento | Dentro 25°-75° | Direzione corretta | Già in corso alla registrazione |
 |---|---|---|---|---|---|
+| 2026-11-23 → 2026-12-08 | movimento anomalo in rialzo (GOOGL) | +0.9% | sì | — | — |
+| 2026-11-23 → 2026-12-08 | movimento anomalo in rialzo (TSLA) | -5.4% | no | — | — |
 | 2026-11-28 → 2026-12-08 | drawdown oltre -25% (AVAX-USD) | -10.3% | no | — | no |
 | 2026-11-20 → 2026-12-07 | movimento anomalo in calo (NVDA) | +4.4% | no | — | — |
 | 2026-11-20 → 2026-12-07 | movimento anomalo in calo (MARA) | -6.7% | sì | — | — |
@@ -85,5 +85,3 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-05 → 2026-11-19 | movimento anomalo in calo (AMD) | +21.0% | no | — | — |
 | 2026-11-04 → 2026-11-18 | drawdown oltre -12% (CL=F) | -4.4% | no | — | no |
 | 2026-11-04 → 2026-11-18 | movimento anomalo in rialzo (AAPL) | +0.8% | no | — | — |
-| 2026-11-04 → 2026-11-18 | movimento anomalo in rialzo (MSFT) | -9.4% | no | — | — |
-| 2026-11-04 → 2026-11-18 | movimento anomalo in rialzo (AMZN) | -0.6% | sì | — | — |
