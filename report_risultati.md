@@ -1,8 +1,8 @@
 # Registro dei risultati
 
-Episodi registrati: **50** · esiti misurati: **38** · in attesa: **12** · ultimo evento: 2026-12-05 00:45 CET
+Episodi registrati: **52** · esiti misurati: **40** · in attesa: **12** · ultimo evento: 2026-12-08 01:49 CET
 
-Calibrazione: 8 esiti su 27 (30%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.05)
+Calibrazione: 9 esiti su 29 (31%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.06)
 
 Regole: esito = chiusura dopo N giorni di borsa sullo stesso asset del backtest. Un segnale verificato con almeno 20 esiti che non batte la frequenza normale (p < 0.05) va riportato a "solo log". Nessun segnale diventa verificato con meno di 20 esiti.
 
@@ -16,22 +16,22 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 4 (+2 già in corso) | 0% | 35% | 43% | -10.3% | 50% | non verificato |
 | drawdown oltre -28% (DOGE-USD) | 8 (8) | 3 (+2 già in corso) | 0% | 52% | 45% | -3.3% | 67% | non verificato |
 | drawdown oltre -18% (ETH-USD) | 2 (2) | 2 | 0% | 33% | 48% | -15.6% | 0% | non verificato |
-| spread credito in allargamento | 4 (0) | 2 (+1 già in corso) | 0% | 55% | 66% | -2.3% | 50% | non verificato |
+| movimento anomalo in calo (NVDA) | 2 (2) | 2 | 50% | 43% | 61% | -7.6% | 0% | non verificato |
+| spread credito in allargamento | 5 (0) | 2 (+1 già in corso) | 0% | 56% | 66% | -2.3% | 50% | non verificato |
 | crypto in paura estrema | 1 (0) | 1 | 0% | 39% | 52% | -10.1% | 0% | non verificato |
 | drawdown oltre -12% (CL=F) | 1 (1) | 1 | 0% | 57% | 56% | -4.4% | 0% | non verificato |
 | drawdown oltre -15% (BTC-USD) | 1 (1) | 1 | 0% | 45% | 51% | -16.4% | 0% | non verificato |
 | drawdown oltre -20% (SOL-USD) | 3 (3) | 1 (+2 già in corso) | 0% | 55% | 48% | -12.9% | 0% | non verificato |
 | drawdown oltre -6% (GC=F) | 2 (2) | 1 (+1 già in corso) | 0% | 68% | 56% | -7.4% | 0% | non verificato |
 | movimento anomalo in calo (AMD) | 1 (1) | 1 | 100% | 69% | 56% | +21.0% | 0% | non verificato |
-| movimento anomalo in calo (NVDA) | 2 (2) | 1 | 0% | 43% | 61% | -19.6% | 0% | non verificato |
-| movimento anomalo in calo (TSLA) | 1 (1) | 1 | 100% | 60% | 54% | +8.9% | 0% | non verificato |
+| movimento anomalo in calo (MARA) | 1 (1) | 1 | 0% | 54% | 45% | -6.7% | 100% | non verificato |
+| movimento anomalo in calo (TSLA) | 2 (2) | 1 | 100% | 60% | 54% | +8.9% | 0% | non verificato |
 | movimento anomalo in rialzo (AAPL) | 1 (1) | 1 | 100% | 75% | 61% | +0.8% | 0% | non verificato |
 | movimento anomalo in rialzo (AMZN) | 1 (1) | 1 | 0% | 55% | 59% | -0.6% | 100% | non verificato |
 | movimento anomalo in rialzo (MSFT) | 1 (1) | 1 | 0% | 88% | 62% | -9.4% | 0% | non verificato |
 | movimento anomalo in rialzo (RIOT) | 1 (1) | 1 | 100% | 67% | 49% | +22.3% | 0% | non verificato |
 | notizie sanzioni | 1 (0) | 1 | 0% | — | — | -10.2% | — | non verificato |
 | drawdown oltre -10% (SI=F) | 1 (1) | 0 (+1 già in corso) | — | 64% | 54% | — | — | non verificato |
-| movimento anomalo in calo (MARA) | 1 (1) | 0 | — | 54% | 45% | — | — | non verificato |
 | movimento anomalo in rialzo (GOOGL) | 2 (2) | 0 | — | 62% | 59% | — | — | non verificato |
 | movimento anomalo in rialzo (TSLA) | 1 (1) | 0 | — | 90% | 54% | — | — | non verificato |
 | notizie dazi_commercio | 1 (0) | 0 | — | 57% | 66% | — | — | non verificato |
@@ -41,8 +41,6 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Dal | Segnale | Posizione | Asset misurato | Orizzonte | Invio | Già in corso alla registrazione |
 |---|---|---|---|---|---|---|
-| 2026-11-20 | movimento anomalo in calo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
-| 2026-11-20 | movimento anomalo in calo (MARA) | MARA Holdings Inc. | MARA | 10 giorni di borsa | push | — |
 | 2026-11-23 | movimento anomalo in rialzo (GOOGL) | Alphabet Inc. Class A | GOOGL | 10 giorni di borsa | push | — |
 | 2026-11-23 | movimento anomalo in rialzo (TSLA) | Tesla Inc. | TSLA | 10 giorni di borsa | push | — |
 | 2026-11-25 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
@@ -53,11 +51,15 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-12-02 | drawdown oltre -25% (AVAX-USD) | Avalanche | AVAX-USD | 10 giorni di borsa | push | sì, dal 2026-12-01 (giorno 1): non confrontato con lo storico |
 | 2026-12-03 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
 | 2026-12-04 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
+| 2026-12-07 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
+| 2026-12-07 | movimento anomalo in calo (TSLA) | Tesla Inc. | TSLA | 10 giorni di borsa | push | — |
 
 ## Ultimi esiti (max 30)
 
 | Dal → al | Segnale | Rendimento | Dentro 25°-75° | Direzione corretta | Già in corso alla registrazione |
 |---|---|---|---|---|---|
+| 2026-11-20 → 2026-12-07 | movimento anomalo in calo (NVDA) | +4.4% | no | — | — |
+| 2026-11-20 → 2026-12-07 | movimento anomalo in calo (MARA) | -6.7% | sì | — | — |
 | 2026-11-19 → 2026-12-04 | VIX elevato | +2.3% | sì | — | — |
 | 2026-11-24 → 2026-12-04 | drawdown oltre -25% (AVAX-USD) | -8.0% | sì | — | no |
 | 2026-11-17 → 2026-12-02 | VIX elevato | +0.9% | sì | — | — |
@@ -86,5 +88,3 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-04 → 2026-11-18 | movimento anomalo in rialzo (MSFT) | -9.4% | no | — | — |
 | 2026-11-04 → 2026-11-18 | movimento anomalo in rialzo (AMZN) | -0.6% | sì | — | — |
 | 2026-11-08 → 2026-11-18 | drawdown oltre -20% (SOL-USD) | -12.9% | no | — | no |
-| 2026-11-03 → 2026-11-17 | movimento anomalo in rialzo (RIOT) | +22.3% | no | — | — |
-| 2026-11-07 → 2026-11-17 | drawdown oltre -25% (AVAX-USD) | -12.7% | no | — | no |
