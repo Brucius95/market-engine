@@ -1,8 +1,8 @@
 # Registro dei risultati
 
-Episodi registrati: **52** · esiti misurati: **43** · in attesa: **9** · ultimo evento: 2026-12-08 01:49 CET
+Episodi registrati: **52** · esiti misurati: **44** · in attesa: **8** · ultimo evento: 2026-12-08 01:49 CET
 
-Calibrazione: 10 esiti su 32 (31%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.05)
+Calibrazione: 10 esiti su 33 (30%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.04)
 
 Regole: esito = chiusura dopo N giorni di borsa sullo stesso asset del backtest. Un segnale verificato con almeno 20 esiti che non batte la frequenza normale (p < 0.05) va riportato a "solo log". Nessun segnale diventa verificato con meno di 20 esiti.
 
@@ -14,7 +14,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 |---|---|---|---|---|---|---|---|---|
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 5 (+2 già in corso) | 0% | 35% | 43% | -10.3% | 40% | non verificato |
 | VIX elevato | 4 (0) | 4 | 50% | 65% | 66% | -0.7% | 50% | non verificato |
-| drawdown oltre -28% (DOGE-USD) | 8 (8) | 3 (+2 già in corso) | 0% | 52% | 45% | -3.3% | 67% | non verificato |
+| drawdown oltre -28% (DOGE-USD) | 8 (8) | 4 (+2 già in corso) | 0% | 52% | 45% | -3.7% | 50% | non verificato |
 | drawdown oltre -18% (ETH-USD) | 2 (2) | 2 | 0% | 33% | 48% | -15.6% | 0% | non verificato |
 | movimento anomalo in calo (NVDA) | 2 (2) | 2 | 50% | 43% | 61% | -7.6% | 0% | non verificato |
 | spread credito in allargamento | 5 (0) | 2 (+1 già in corso) | 0% | 56% | 66% | -2.3% | 50% | non verificato |
@@ -43,7 +43,6 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 |---|---|---|---|---|---|---|
 | 2026-11-25 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-11-27 | notizie dazi_commercio | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
-| 2026-11-29 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
 | 2026-11-30 | movimento anomalo in rialzo (GOOGL) | Alphabet Inc. Class A | GOOGL | 10 giorni di borsa | push | — |
 | 2026-12-02 | drawdown oltre -25% (AVAX-USD) | Avalanche | AVAX-USD | 10 giorni di borsa | push | sì, dal 2026-12-01 (giorno 1): non confrontato con lo storico |
 | 2026-12-03 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
@@ -55,6 +54,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Dal → al | Segnale | Rendimento | Dentro 25°-75° | Direzione corretta | Già in corso alla registrazione |
 |---|---|---|---|---|---|
+| 2026-11-29 → 2026-12-09 | drawdown oltre -28% (DOGE-USD) | -15.1% | no | — | no |
 | 2026-11-23 → 2026-12-08 | movimento anomalo in rialzo (GOOGL) | +0.9% | sì | — | — |
 | 2026-11-23 → 2026-12-08 | movimento anomalo in rialzo (TSLA) | -5.4% | no | — | — |
 | 2026-11-28 → 2026-12-08 | drawdown oltre -25% (AVAX-USD) | -10.3% | no | — | no |
@@ -84,4 +84,3 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-05 → 2026-11-19 | movimento anomalo in calo (TSLA) | +8.9% | no | — | — |
 | 2026-11-05 → 2026-11-19 | movimento anomalo in calo (AMD) | +21.0% | no | — | — |
 | 2026-11-04 → 2026-11-18 | drawdown oltre -12% (CL=F) | -4.4% | no | — | no |
-| 2026-11-04 → 2026-11-18 | movimento anomalo in rialzo (AAPL) | +0.8% | no | — | — |
