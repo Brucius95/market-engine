@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **52** · esiti misurati: **44** · in attesa: **8** · ultimo evento: 2026-12-08 01:49 CET
+Episodi registrati: **53** · esiti misurati: **44** · in attesa: **9** · ultimo evento: 2026-12-10 11:37 CET
 
 Calibrazione: 10 esiti su 33 (30%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.04)
 
@@ -14,7 +14,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 |---|---|---|---|---|---|---|---|---|
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 5 (+2 già in corso) | 0% | 35% | 43% | -10.3% | 40% | non verificato |
 | VIX elevato | 4 (0) | 4 | 50% | 65% | 66% | -0.7% | 50% | non verificato |
-| drawdown oltre -28% (DOGE-USD) | 8 (8) | 4 (+2 già in corso) | 0% | 52% | 45% | -3.7% | 50% | non verificato |
+| drawdown oltre -28% (DOGE-USD) | 9 (9) | 4 (+2 già in corso) | 0% | 52% | 45% | -3.7% | 50% | non verificato |
 | drawdown oltre -18% (ETH-USD) | 2 (2) | 2 | 0% | 33% | 48% | -15.6% | 0% | non verificato |
 | movimento anomalo in calo (NVDA) | 2 (2) | 2 | 50% | 43% | 61% | -7.6% | 0% | non verificato |
 | spread credito in allargamento | 5 (0) | 2 (+1 già in corso) | 0% | 56% | 66% | -2.3% | 50% | non verificato |
@@ -49,6 +49,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-12-04 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
 | 2026-12-07 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-07 | movimento anomalo in calo (TSLA) | Tesla Inc. | TSLA | 10 giorni di borsa | push | — |
+| 2026-12-10 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
 
 ## Ultimi esiti (max 30)
 
