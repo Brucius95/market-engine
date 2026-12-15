@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **55** · esiti misurati: **50** · in attesa: **5** · ultimo evento: 2026-12-11 04:52 CET
+Episodi registrati: **56** · esiti misurati: **50** · in attesa: **6** · ultimo evento: 2026-12-15 23:37 CET
 
 Calibrazione: 11 esiti su 38 (29%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.01)
 
@@ -14,7 +14,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 |---|---|---|---|---|---|---|---|---|
 | drawdown oltre -28% (DOGE-USD) | 9 (9) | 6 (+2 già in corso) | 0% | 52% | 45% | -3.7% | 50% | non verificato |
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 5 (+3 già in corso) | 0% | 35% | 43% | -10.3% | 40% | non verificato |
-| VIX elevato | 5 (0) | 4 | 50% | 65% | 66% | -0.7% | 50% | non verificato |
+| VIX elevato | 6 (0) | 4 | 50% | 65% | 66% | -0.7% | 50% | non verificato |
 | spread credito in allargamento | 6 (0) | 3 (+1 già in corso) | 0% | 56% | 66% | -1.8% | 33% | non verificato |
 | drawdown oltre -18% (ETH-USD) | 2 (2) | 2 | 0% | 33% | 48% | -15.6% | 0% | non verificato |
 | movimento anomalo in calo (NVDA) | 2 (2) | 2 | 50% | 43% | 61% | -7.6% | 0% | non verificato |
@@ -46,6 +46,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-12-10 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
 | 2026-12-10 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-10 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
+| 2026-12-15 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 
 ## Ultimi esiti (max 30)
 
