@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **57** · esiti misurati: **50** · in attesa: **7** · ultimo evento: 2026-12-17 20:22 CET
+Episodi registrati: **58** · esiti misurati: **50** · in attesa: **8** · ultimo evento: 2026-12-18 02:58 CET
 
 Calibrazione: 11 esiti su 38 (29%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.01)
 
@@ -16,7 +16,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 5 (+3 già in corso) | 0% | 35% | 43% | -10.3% | 40% | non verificato |
 | VIX elevato | 6 (0) | 4 | 50% | 65% | 66% | -0.7% | 50% | non verificato |
 | spread credito in allargamento | 6 (0) | 3 (+1 già in corso) | 0% | 56% | 66% | -1.8% | 33% | non verificato |
-| drawdown oltre -18% (ETH-USD) | 2 (2) | 2 | 0% | 33% | 48% | -15.6% | 0% | non verificato |
+| drawdown oltre -18% (ETH-USD) | 3 (3) | 2 | 0% | 31% | 48% | -15.6% | 0% | non verificato |
 | movimento anomalo in calo (NVDA) | 2 (2) | 2 | 50% | 43% | 61% | -7.6% | 0% | non verificato |
 | movimento anomalo in rialzo (GOOGL) | 2 (2) | 2 | 50% | 62% | 59% | -4.3% | 50% | non verificato |
 | crypto in paura estrema | 1 (0) | 1 | 0% | 39% | 52% | -10.1% | 0% | non verificato |
@@ -49,6 +49,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-12-10 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-15 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
+| 2026-12-18 | drawdown oltre -18% (ETH-USD) | Ethereum | ETH-USD | 10 giorni di borsa | push | sì, dal 2026-11-12 (giorno 35): non confrontato con lo storico |
 
 ## Ultimi esiti (max 30)
 
