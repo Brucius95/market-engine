@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **59** · esiti misurati: **50** · in attesa: **9** · ultimo evento: 2026-12-18 08:57 CET
+Episodi registrati: **60** · esiti misurati: **50** · in attesa: **10** · ultimo evento: 2026-12-19 03:00 CET
 
 Calibrazione: 11 esiti su 38 (29%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.01)
 
@@ -35,7 +35,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | notizie dazi_commercio | 1 (0) | 1 | 0% | 57% | 66% | -3.1% | 0% | non verificato |
 | notizie sanzioni | 1 (0) | 1 | 0% | — | — | -10.2% | — | non verificato |
 | drawdown oltre -10% (SI=F) | 1 (1) | 0 (+1 già in corso) | — | 64% | 54% | — | — | non verificato |
-| movimento anomalo in rialzo (NVDA) | 2 (2) | 0 | — | 56% | 60% | — | — | non verificato |
+| movimento anomalo in rialzo (NVDA) | 3 (3) | 0 | — | 56% | 60% | — | — | non verificato |
 | positioning net-short | 1 (0) | 0 (+1 già in corso) | — | — | — | — | — | non verificato |
 
 ## In attesa di esito
@@ -48,6 +48,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-12-10 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-10 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-15 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
+| 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
 | 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
 | 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
 | 2026-12-18 | drawdown oltre -18% (ETH-USD) | Ethereum | ETH-USD | 10 giorni di borsa | push | sì, dal 2026-11-12 (giorno 35): non confrontato con lo storico |
