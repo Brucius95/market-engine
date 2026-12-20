@@ -1,8 +1,8 @@
 # Registro dei risultati
 
-Episodi registrati: **60** · esiti misurati: **50** · in attesa: **10** · ultimo evento: 2026-12-19 03:00 CET
+Episodi registrati: **60** · esiti misurati: **51** · in attesa: **9** · ultimo evento: 2026-12-19 03:00 CET
 
-Calibrazione: 11 esiti su 38 (29%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.01)
+Calibrazione: 11 esiti su 39 (28%) dentro l'intervallo 25°-75° (atteso circa 50%, p < 0.01)
 
 Regole: esito = chiusura dopo N giorni di borsa sullo stesso asset del backtest. Un segnale verificato con almeno 20 esiti che non batte la frequenza normale (p < 0.05) va riportato a "solo log". Nessun segnale diventa verificato con meno di 20 esiti.
 
@@ -12,7 +12,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Segnale | Episodi (push) | Esiti | In rialzo | Storico | Normale | Mediana | Dentro 25°-75° | Stato |
 |---|---|---|---|---|---|---|---|---|
-| drawdown oltre -28% (DOGE-USD) | 9 (9) | 6 (+2 già in corso) | 0% | 52% | 45% | -3.7% | 50% | non verificato |
+| drawdown oltre -28% (DOGE-USD) | 9 (9) | 7 (+2 già in corso) | 14% | 52% | 45% | -3.3% | 43% | non verificato |
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 5 (+3 già in corso) | 0% | 35% | 43% | -10.3% | 40% | non verificato |
 | VIX elevato | 6 (0) | 4 | 50% | 65% | 66% | -0.7% | 50% | non verificato |
 | spread credito in allargamento | 6 (0) | 3 (+1 già in corso) | 0% | 56% | 66% | -1.8% | 33% | non verificato |
@@ -44,7 +44,6 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 |---|---|---|---|---|---|---|
 | 2026-12-07 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-07 | movimento anomalo in calo (TSLA) | Tesla Inc. | TSLA | 10 giorni di borsa | push | — |
-| 2026-12-10 | drawdown oltre -28% (DOGE-USD) | Dogecoin | DOGE-USD | 10 giorni di borsa | push | no |
 | 2026-12-10 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-10 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-15 | VIX elevato | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
@@ -57,6 +56,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Dal → al | Segnale | Rendimento | Dentro 25°-75° | Direzione corretta | Già in corso alla registrazione |
 |---|---|---|---|---|---|
+| 2026-12-10 → 2026-12-20 | drawdown oltre -28% (DOGE-USD) | +6.6% | no | — | no |
 | 2026-12-04 → 2026-12-15 | drawdown oltre -28% (DOGE-USD) | -2.5% | sì | — | no |
 | 2026-11-30 → 2026-12-14 | movimento anomalo in rialzo (GOOGL) | -9.6% | no | — | — |
 | 2026-12-03 → 2026-12-13 | drawdown oltre -28% (DOGE-USD) | -14.8% | no | — | no |
@@ -86,4 +86,3 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-12 → 2026-11-22 | drawdown oltre -15% (BTC-USD) | -16.4% | no | — | no |
 | 2026-11-06 → 2026-11-20 | notizie sanzioni | -10.2% | — | — | — |
 | 2026-11-06 → 2026-11-20 | spread credito in allargamento | -4.5% | no | — | — |
-| 2026-11-06 → 2026-11-20 | VIX elevato | -4.5% | no | — | — |
