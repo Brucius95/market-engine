@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **61** · esiti misurati: **53** · in attesa: **8** · ultimo evento: 2026-12-21 18:15 CET
+Episodi registrati: **62** · esiti misurati: **53** · in attesa: **9** · ultimo evento: 2026-12-22 12:56 CET
 
 Calibrazione: 12 esiti su 41 (29%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.01)
 
@@ -23,7 +23,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | crypto in paura estrema | 1 (1) | 1 | 0% | 39% | 52% | -10.1% | 0% | non verificato |
 | drawdown oltre -12% (CL=F) | 1 (1) | 1 | 0% | 57% | 56% | -4.4% | 0% | non verificato |
 | drawdown oltre -15% (BTC-USD) | 1 (1) | 1 | 0% | 45% | 51% | -16.4% | 0% | non verificato |
-| drawdown oltre -20% (SOL-USD) | 4 (4) | 1 (+2 già in corso) | 0% | 54% | 47% | -12.9% | 0% | non verificato |
+| drawdown oltre -20% (SOL-USD) | 5 (5) | 1 (+2 già in corso) | 0% | 54% | 47% | -12.9% | 0% | non verificato |
 | drawdown oltre -6% (GC=F) | 2 (2) | 1 (+1 già in corso) | 0% | 68% | 56% | -7.4% | 0% | non verificato |
 | movimento anomalo in calo (AMD) | 1 (1) | 1 | 100% | 69% | 56% | +21.0% | 0% | non verificato |
 | movimento anomalo in calo (MARA) | 1 (1) | 1 | 0% | 54% | 45% | -6.7% | 100% | non verificato |
@@ -50,6 +50,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
 | 2026-12-18 | drawdown oltre -18% (ETH-USD) | Ethereum | ETH-USD | 10 giorni di borsa | push | sì, dal 2026-11-12 (giorno 35): non confrontato con lo storico |
 | 2026-12-21 | drawdown oltre -20% (SOL-USD) | Solana | SOL-USD | 10 giorni di borsa | push | no |
+| 2026-12-22 | drawdown oltre -20% (SOL-USD) | Solana | SOL-USD | 10 giorni di borsa | push | no |
 
 ## Ultimi esiti (max 30)
 
