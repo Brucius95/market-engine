@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **62** · esiti misurati: **53** · in attesa: **9** · ultimo evento: 2026-12-22 12:56 CET
+Episodi registrati: **63** · esiti misurati: **53** · in attesa: **10** · ultimo evento: 2026-12-23 18:44 CET
 
 Calibrazione: 12 esiti su 41 (29%) dentro l'intervallo 25°-75° (atteso circa 50%, p 0.01)
 
@@ -15,7 +15,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | drawdown oltre -28% (DOGE-USD) | 9 (9) | 7 (+2 già in corso) | 14% | 52% | 45% | -3.3% | 43% | non verificato |
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 5 (+3 già in corso) | 0% | 35% | 43% | -10.3% | 40% | non verificato |
 | VIX elevato | 6 (0) | 4 | 50% | 65% | 66% | -0.7% | 50% | non verificato |
-| spread credito in allargamento | 6 (0) | 4 (+1 già in corso) | 25% | 56% | 66% | -1.0% | 50% | non verificato |
+| spread credito in allargamento | 7 (0) | 4 (+1 già in corso) | 25% | 55% | 65% | -1.0% | 50% | non verificato |
 | drawdown oltre -18% (ETH-USD) | 3 (3) | 2 | 0% | 31% | 48% | -15.6% | 0% | non verificato |
 | movimento anomalo in calo (NVDA) | 2 (2) | 2 | 50% | 43% | 61% | -7.6% | 0% | non verificato |
 | movimento anomalo in calo (TSLA) | 2 (2) | 2 | 100% | 60% | 54% | +7.9% | 0% | non verificato |
@@ -51,6 +51,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-12-18 | drawdown oltre -18% (ETH-USD) | Ethereum | ETH-USD | 10 giorni di borsa | push | sì, dal 2026-11-12 (giorno 35): non confrontato con lo storico |
 | 2026-12-21 | drawdown oltre -20% (SOL-USD) | Solana | SOL-USD | 10 giorni di borsa | push | no |
 | 2026-12-22 | drawdown oltre -20% (SOL-USD) | Solana | SOL-USD | 10 giorni di borsa | push | no |
+| 2026-12-23 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 
 ## Ultimi esiti (max 30)
 
