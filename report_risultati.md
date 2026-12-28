@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **64** · esiti misurati: **55** · in attesa: **9** · ultimo evento: 2026-12-24 18:00 CET
+Episodi registrati: **64** · esiti misurati: **56** · in attesa: **8** · ultimo evento: 2026-12-24 18:00 CET
 
 Calibrazione: 12 esiti su 43 (28%) dentro l'intervallo 25°-75° (atteso circa 50%, p < 0.01)
 
@@ -16,7 +16,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | VIX elevato | 6 (0) | 5 | 60% | 65% | 66% | +0.9% | 40% | non verificato |
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 5 (+3 già in corso) | 0% | 35% | 43% | -10.3% | 40% | non verificato |
 | spread credito in allargamento | 7 (0) | 5 (+1 già in corso) | 40% | 55% | 65% | -0.1% | 40% | non verificato |
-| drawdown oltre -18% (ETH-USD) | 3 (3) | 2 | 0% | 31% | 48% | -15.6% | 0% | non verificato |
+| drawdown oltre -18% (ETH-USD) | 3 (3) | 2 (+1 già in corso) | 0% | 31% | 48% | -15.6% | 0% | non verificato |
 | movimento anomalo in calo (NVDA) | 2 (2) | 2 | 50% | 43% | 61% | -7.6% | 0% | non verificato |
 | movimento anomalo in calo (TSLA) | 2 (2) | 2 | 100% | 60% | 54% | +7.9% | 0% | non verificato |
 | movimento anomalo in rialzo (GOOGL) | 2 (2) | 2 | 50% | 62% | 59% | -4.3% | 50% | non verificato |
@@ -46,7 +46,6 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
 | 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
 | 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
-| 2026-12-18 | drawdown oltre -18% (ETH-USD) | Ethereum | ETH-USD | 10 giorni di borsa | push | sì, dal 2026-11-12 (giorno 35): non confrontato con lo storico |
 | 2026-12-21 | drawdown oltre -20% (SOL-USD) | Solana | SOL-USD | 10 giorni di borsa | push | no |
 | 2026-12-22 | drawdown oltre -20% (SOL-USD) | Solana | SOL-USD | 10 giorni di borsa | push | no |
 | 2026-12-23 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
@@ -56,6 +55,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Dal → al | Segnale | Rendimento | Dentro 25°-75° | Direzione corretta | Già in corso alla registrazione |
 |---|---|---|---|---|---|
+| 2026-12-18 → 2026-12-28 | drawdown oltre -18% (ETH-USD) | +2.0% | — | — | sì, dal 2026-11-12 (giorno 35): non confrontato con lo storico |
 | 2026-12-10 → 2026-12-24 | VIX elevato | +5.5% | no | — | — |
 | 2026-12-10 → 2026-12-24 | spread credito in allargamento | +5.5% | no | — | — |
 | 2026-12-07 → 2026-12-21 | spread credito in allargamento | +1.4% | sì | — | — |
@@ -85,4 +85,3 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-12 → 2026-11-26 | drawdown oltre -6% (GC=F) | -7.4% | no | — | no |
 | 2026-11-16 → 2026-11-26 | drawdown oltre -28% (DOGE-USD) | -3.5% | — | — | sì, dal 2026-11-14 (giorno 1): non confrontato con lo storico |
 | 2026-11-14 → 2026-11-24 | drawdown oltre -28% (DOGE-USD) | -3.3% | sì | — | no |
-| 2026-11-14 → 2026-11-24 | drawdown oltre -25% (AVAX-USD) | -7.2% | sì | — | no |
