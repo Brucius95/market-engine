@@ -1,6 +1,6 @@
 # Registro dei risultati
 
-Episodi registrati: **64** · esiti misurati: **56** · in attesa: **8** · ultimo evento: 2026-12-24 18:00 CET
+Episodi registrati: **66** · esiti misurati: **56** · in attesa: **10** · ultimo evento: 2026-12-29 17:42 CET
 
 Calibrazione: 12 esiti su 43 (28%) dentro l'intervallo 25°-75° (atteso circa 50%, p < 0.01)
 
@@ -32,9 +32,9 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | movimento anomalo in rialzo (MSFT) | 1 (1) | 1 | 0% | 88% | 62% | -9.4% | 0% | non verificato |
 | movimento anomalo in rialzo (RIOT) | 1 (1) | 1 | 100% | 67% | 49% | +22.3% | 0% | non verificato |
 | movimento anomalo in rialzo (TSLA) | 1 (1) | 1 | 0% | 90% | 54% | -5.4% | 0% | non verificato |
-| notizie dazi_commercio | 1 (0) | 1 | 0% | 57% | 66% | -3.1% | 0% | non verificato |
+| notizie dazi_commercio | 2 (0) | 1 | 0% | 57% | 65% | -3.1% | 0% | non verificato |
 | notizie sanzioni | 1 (0) | 1 | 0% | — | — | -10.2% | — | non verificato |
-| drawdown oltre -10% (SI=F) | 1 (1) | 0 (+1 già in corso) | — | 64% | 54% | — | — | non verificato |
+| drawdown oltre -10% (SI=F) | 2 (2) | 0 (+1 già in corso) | — | 63% | 53% | — | — | non verificato |
 | movimento anomalo in rialzo (NVDA) | 3 (3) | 0 | — | 56% | 60% | — | — | non verificato |
 | positioning net-short | 1 (0) | 0 (+1 già in corso) | — | — | — | — | — | non verificato |
 
@@ -50,6 +50,8 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-12-22 | drawdown oltre -20% (SOL-USD) | Solana | SOL-USD | 10 giorni di borsa | push | no |
 | 2026-12-23 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-24 | drawdown oltre -6% (GC=F) | Xetra-Gold (proxy: futures oro CME) | GC=F | 10 giorni di borsa | push | sì, dal 2026-11-12 (giorno 29): non confrontato con lo storico |
+| 2026-12-29 | drawdown oltre -10% (SI=F) | WisdomTree Physical Silver (proxy: futures argento CME) | SI=F | 10 giorni di borsa | push | sì, dal 2026-09-28 (giorno 64): non confrontato con lo storico |
+| 2026-12-29 | notizie dazi_commercio | iShares Core S&P 500 UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 
 ## Ultimi esiti (max 30)
 
