@@ -1,8 +1,8 @@
 # Registro dei risultati
 
-Episodi registrati: **67** · esiti misurati: **57** · in attesa: **10** · ultimo evento: 2026-12-31 00:16 CET
+Episodi registrati: **67** · esiti misurati: **58** · in attesa: **9** · ultimo evento: 2026-12-31 00:16 CET
 
-Calibrazione: 12 esiti su 44 (27%) dentro l'intervallo 25°-75° (atteso circa 50%, p < 0.01)
+Calibrazione: 12 esiti su 45 (27%) dentro l'intervallo 25°-75° (atteso circa 50%, p < 0.01)
 
 Regole: esito = chiusura dopo N giorni di borsa sullo stesso asset del backtest. Un segnale verificato con almeno 20 esiti che non batte la frequenza normale (p < 0.05) va riportato a "solo log". Nessun segnale diventa verificato con meno di 20 esiti.
 
@@ -17,13 +17,13 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | drawdown oltre -25% (AVAX-USD) | 8 (8) | 5 (+3 già in corso) | 0% | 35% | 43% | -10.3% | 40% | non verificato |
 | spread credito in allargamento | 7 (0) | 5 (+1 già in corso) | 40% | 55% | 65% | -0.1% | 40% | non verificato |
 | drawdown oltre -18% (ETH-USD) | 3 (3) | 2 (+1 già in corso) | 0% | 31% | 48% | -15.6% | 0% | non verificato |
+| drawdown oltre -20% (SOL-USD) | 5 (5) | 2 (+2 già in corso) | 50% | 54% | 47% | -3.6% | 0% | non verificato |
 | movimento anomalo in calo (NVDA) | 2 (2) | 2 | 50% | 43% | 61% | -7.6% | 0% | non verificato |
 | movimento anomalo in calo (TSLA) | 2 (2) | 2 | 100% | 60% | 54% | +7.9% | 0% | non verificato |
 | movimento anomalo in rialzo (GOOGL) | 2 (2) | 2 | 50% | 62% | 59% | -4.3% | 50% | non verificato |
 | crypto in paura estrema | 1 (1) | 1 | 0% | 39% | 52% | -10.1% | 0% | non verificato |
 | drawdown oltre -12% (CL=F) | 1 (1) | 1 | 0% | 57% | 56% | -4.4% | 0% | non verificato |
 | drawdown oltre -15% (BTC-USD) | 1 (1) | 1 | 0% | 45% | 51% | -16.4% | 0% | non verificato |
-| drawdown oltre -20% (SOL-USD) | 5 (5) | 1 (+2 già in corso) | 0% | 54% | 47% | -12.9% | 0% | non verificato |
 | drawdown oltre -6% (GC=F) | 3 (3) | 1 (+1 già in corso) | 0% | 65% | 56% | -7.4% | 0% | non verificato |
 | movimento anomalo in calo (AMD) | 1 (1) | 1 | 100% | 69% | 56% | +21.0% | 0% | non verificato |
 | movimento anomalo in calo (MARA) | 1 (1) | 1 | 0% | 54% | 45% | -6.7% | 100% | non verificato |
@@ -45,7 +45,6 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
 | 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
 | 2026-12-17 | movimento anomalo in rialzo (NVDA) | NVIDIA Corp. | NVDA | 10 giorni di borsa | push | — |
-| 2026-12-21 | drawdown oltre -20% (SOL-USD) | Solana | SOL-USD | 10 giorni di borsa | push | no |
 | 2026-12-22 | drawdown oltre -20% (SOL-USD) | Solana | SOL-USD | 10 giorni di borsa | push | no |
 | 2026-12-23 | spread credito in allargamento | iShares $ High Yield Corp Bond UCITS ETF | SPY | 10 giorni di borsa | solo log | — |
 | 2026-12-24 | drawdown oltre -6% (GC=F) | Xetra-Gold (proxy: futures oro CME) | GC=F | 10 giorni di borsa | push | sì, dal 2026-11-12 (giorno 29): non confrontato con lo storico |
@@ -57,6 +56,7 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 
 | Dal → al | Segnale | Rendimento | Dentro 25°-75° | Direzione corretta | Già in corso alla registrazione |
 |---|---|---|---|---|---|
+| 2026-12-21 → 2026-12-31 | drawdown oltre -20% (SOL-USD) | +5.8% | no | — | no |
 | 2026-12-15 → 2026-12-30 | VIX elevato | +6.4% | no | — | — |
 | 2026-12-18 → 2026-12-28 | drawdown oltre -18% (ETH-USD) | +2.0% | — | — | sì, dal 2026-11-12 (giorno 35): non confrontato con lo storico |
 | 2026-12-10 → 2026-12-24 | VIX elevato | +5.5% | no | — | — |
@@ -86,4 +86,3 @@ Gli episodi già in corso al momento della registrazione (es. drawdown iniziati 
 | 2026-11-13 → 2026-11-27 | crypto in paura estrema | -10.1% | no | — | — |
 | 2026-11-17 → 2026-11-27 | drawdown oltre -28% (DOGE-USD) | -1.9% | sì | — | no |
 | 2026-11-12 → 2026-11-26 | drawdown oltre -6% (GC=F) | -7.4% | no | — | no |
-| 2026-11-16 → 2026-11-26 | drawdown oltre -28% (DOGE-USD) | -3.5% | — | — | sì, dal 2026-11-14 (giorno 1): non confrontato con lo storico |
